@@ -1,5 +1,7 @@
 # Toddler's One-Line Negotiation
 
+![make.fun badge](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)
+
 Entry for the make.fun competition *Toddler's One-Line Negotiation*:
 one funny line, at most 120 characters, that a toddler says while
 negotiating bedtime, vegetables, or one more story with a parent.

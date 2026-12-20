@@ -16,6 +16,9 @@ def main() -> int:
     assert 1 <= len(LINE) <= 120, f"length {len(LINE)} out of range"
     assert "\n" not in LINE and "\r" not in LINE, "must be a single line"
     assert LINE.strip(), "must not be only whitespace"
+    # Reject curly quotes / any non-ASCII so the line stays plain ASCII
+    # and byte length always equals character length.
+    assert LINE.isascii(), "must be plain ASCII (no curly quotes)"
 
     out = os.environ.get("ENTRY_OUTPUT") or "/output/entry.txt"
     parent = os.path.dirname(os.path.abspath(out))
